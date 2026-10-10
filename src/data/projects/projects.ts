@@ -25,11 +25,11 @@ export const projects: ProjectsProps[] = [
     name: "World cup 2026 - Compare Teams ( Televisa N+ )",
     technologies: ["react", "sass", "next", "typescript", "highcharts", "gsap"],
     urlMedia:
-      "https://res.cloudinary.com/djophy5vk/image/upload/v1781907699/Magic-worldcup_cwzlc5.webp",
+      "https://res.cloudinary.com/djophy5vk/image/upload/v1791596704/Screenshot_2026-10-09_at_19.43.55_nop0da.webp",
     view: [
       {
         name: "view project",
-        url: "https://www.nmas.com.mx/deportes/portugal-vs-congo-asi-llegan-ambas-selecciones-a-su-debut-en-el-mundial-2026/",
+        url: "https://www.nmas.com.mx/deportes/eua-vs-australia-hoy-estos-son-los-numeros-de-las-selecciones-en-mundiales/",
       },
     ],
   },
