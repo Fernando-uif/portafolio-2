@@ -98,4 +98,13 @@ export const technologies: TechnologiesProps[] = [
   {
     name: "click up",
   },
+  {
+    name: "chatgpt",
+  },
+  {
+    name: "Claude",
+  },
+  {
+    name: "Claude code",
+  },
 ];
