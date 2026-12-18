@@ -1,110 +1,42 @@
 interface TechnologiesProps {
+  /** Unique, stable identifier (use as React `key`). */
+  id: string;
   name: string;
 }
 export const technologies: TechnologiesProps[] = [
-  {
-    name: "HTML",
-  },
-  {
-    name: "CSS",
-  },
-  {
-    name: "SASS",
-  },
-  {
-    name: "boostrap",
-  },
-  {
-    name: "tailwind",
-  },
-  {
-    name: "style components",
-  },
-  {
-    name: "Javascript",
-  },
-  {
-    name: "jquery",
-  },
-  {
-    name: "nodejs",
-  },
-  {
-    name: "Typescript",
-  },
-  {
-    name: "jest",
-  },
-  {
-    name: "React",
-  },
-  {
-    name: "redux",
-  },
-  {
-    name: "Zustand",
-  },
-  {
-    name: "graphql/apollo",
-  },
-  {
-    name: "nextjs",
-  },
-  {
-    name: "payload",
-  },
-  {
-    name: "Storybook",
-  },
-  {
-    name: "mapbox studio",
-  },
-  {
-    name: "mapbox Gl",
-  },
-  {
-    name: "highcharts",
-  },
-  {
-    name: "gsap",
-  },
-  {
-    name: "d3js",
-  },
-  {
-    name: "python",
-  },
-  {
-    name: "git",
-  },
-  {
-    name: "github",
-  },
-  {
-    name: "bitbucket",
-  },
-  {
-    name: "postman",
-  },
-  {
-    name: "npm",
-  },
-  {
-    name: "yarn",
-  },
-  {
-    name: "jira",
-  },
-  {
-    name: "click up",
-  },
-  {
-    name: "chatgpt",
-  },
-  {
-    name: "Claude",
-  },
-  {
-    name: "Claude code",
-  },
+  { id: "html", name: "HTML" },
+  { id: "css", name: "CSS" },
+  { id: "sass", name: "SASS" },
+  { id: "boostrap", name: "boostrap" },
+  { id: "tailwind", name: "tailwind" },
+  { id: "style-components", name: "style components" },
+  { id: "javascript", name: "Javascript" },
+  { id: "jquery", name: "jquery" },
+  { id: "nodejs", name: "nodejs" },
+  { id: "typescript", name: "Typescript" },
+  { id: "jest", name: "jest" },
+  { id: "react", name: "React" },
+  { id: "redux", name: "redux" },
+  { id: "zustand", name: "Zustand" },
+  { id: "graphql-apollo", name: "graphql/apollo" },
+  { id: "nextjs", name: "nextjs" },
+  { id: "payload", name: "payload" },
+  { id: "storybook", name: "Storybook" },
+  { id: "mapbox-studio", name: "mapbox studio" },
+  { id: "mapbox-gl", name: "mapbox Gl" },
+  { id: "highcharts", name: "highcharts" },
+  { id: "gsap", name: "gsap" },
+  { id: "d3js", name: "d3js" },
+  { id: "python", name: "python" },
+  { id: "git", name: "git" },
+  { id: "github", name: "github" },
+  { id: "bitbucket", name: "bitbucket" },
+  { id: "postman", name: "postman" },
+  { id: "npm", name: "npm" },
+  { id: "yarn", name: "yarn" },
+  { id: "jira", name: "jira" },
+  { id: "click-up", name: "click up" },
+  { id: "chatgpt", name: "chatgpt" },
+  { id: "claude", name: "Claude" },
+  { id: "claude-code", name: "Claude code" },
 ];

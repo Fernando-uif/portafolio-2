@@ -11,10 +11,10 @@
   "dependencies": {
     "@gsap/react": "2.1.1",
     "gsap": "3.12.5",
-    "next": "14.0.4",
+    "next": "15.5.31",
     "react": "18",
     "react-dom": "18",
-    "sharp": "0.33.2"
+    "sharp": "0.35.6"
   },
   "devDependencies": {
     "@types/node": "20",
@@ -23,7 +23,7 @@
     "eslint": "8",
     "eslint-config-next": "14.0.4",
     "sass": "1.69.7",
-    "typescript": "5"
+    "typescript": "6.0.3"
   },
   "engines": {
     "node": ">=22.0.0",

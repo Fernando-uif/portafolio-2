@@ -56,32 +56,23 @@ const SingleProject = ({
           <div
             className={`${singleProjectStyle["singleProject__useTechnologies"]}`}
           >
-            {Children.toArray(
-              technologies.map((techno) => (
-                <>
-                  <span
-                    className={`${singleProjectStyle["singleProject__useTechnologies-item"]}`}
-                  >
-                    {techno}
-                  </span>
-                </>
-              )),
-            )}
+            {technologies.map((techno,index) => (
+              <span
+              key={index}
+                className={`${singleProjectStyle["singleProject__useTechnologies-item"]}`}
+              >
+                {techno}
+              </span>
+            ))}
           </div>
 
           <div
             className={`${singleProjectStyle["singleProject__wrapperSources"]}`}
           >
-            {Children.toArray(
-              view.map((src, index) => {
-                if (!src?.name) return <></>;
-                return (
-                  <>
-                    <ContactMe name={src.name} url={src.url} />
-                  </>
-                );
-              }),
-            )}
+            {view.map((src) => {
+              if (!src?.name) return <></>;
+              return <ContactMe key={src.id} name={src.name} url={src.url} />;
+            })}
           </div>
         </figcaption>
       </figure>

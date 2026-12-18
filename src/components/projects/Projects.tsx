@@ -1,28 +1,29 @@
 "use client";
 
-import { Children, useRef } from "react";
-import gsap from "gsap";
+import { useRef } from "react";
+
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
+import gsap from "gsap";
 
+import { projects } from "@/data/projects/projects";
 import ContactMe from "../contact/ContactMe";
 import SingleProject from "./SingleProject";
-import { projects } from "@/data/projects/projects";
 
 import projectStyles from "@/sass/projects/projects.module.scss";
 
 gsap.registerPlugin(useGSAP);
-gsap.registerPlugin(ScrollTrigger);
 
 const Projects = () => {
   const container = useRef<HTMLDivElement>(null);
-
+  
   useGSAP(
     () => {
+      gsap.registerPlugin(ScrollTrigger);
       if (!container.current) return;
 
       const projects: HTMLDivElement[] = gsap.utils.toArray(
-        container.current.children
+        container.current.children,
       );
 
       projects.forEach((project) => {
@@ -38,11 +39,11 @@ const Projects = () => {
               trigger: project,
               start: "top center",
             },
-          }
+          },
         );
       });
     },
-    { scope: container }
+    { scope: container },
   );
   return (
     <section className={`${projectStyles["project"]}`}>
@@ -57,11 +58,9 @@ const Projects = () => {
         ref={container}
         className={`${projectStyles["project__wrapperProjects"]}`}
       >
-        {Children.toArray(
-          projects.map((project, index) => {
-            return <SingleProject key={index} {...project} />;
-          })
-        )}
+        {projects.map((project) => {
+          return <SingleProject key={project.id} {...project} />;
+        })}
       </div>
     </section>
   );
